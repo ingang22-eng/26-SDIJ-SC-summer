@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>차병건T 시대인재 예비고1 통합과학 설명회</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans KR"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#1e3a8a', // blue-900
+                        secondary: '#3b82f6', // blue-500
+                        accent: '#fbbf24', // amber-400
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .fade-in { animation: fadeIn 1s ease-in forwards; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #3b82f6, #1e3a8a);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-gray-800 font-sans antialiased selection:bg-blue-200 selection:text-blue-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 font-bold text-xl text-primary tracking-tight">
+                    <i class="fas fa-flask text-secondary mr-2"></i>1등 과학 연구소
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-gray-600">
+                    <a href="#profile" class="hover:text-primary transition-colors">강사소개</a>
+                    <a href="#analysis" class="hover:text-primary transition-colors">내신분석</a>
+                    <a href="#system" class="hover:text-primary transition-colors">관리시스템</a>
+                    <a href="#results" class="hover:text-primary transition-colors">실적/커리큘럼</a>
+                </div>
+                <div class="hidden md:block">
+                    <a href="#contact" class="bg-primary text-white px-5 py-2 rounded-full font-medium hover:bg-blue-800 transition-colors shadow-md">
+                        수강문의
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-24 pb-32 flex items-center min-h-[80vh] overflow-hidden bg-primary text-white">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&q=80&w=2070')] bg-cover bg-center opacity-10 mix-blend-overlay"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-blue-900 to-transparent"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <div class="inline-block bg-blue-800 text-blue-100 px-4 py-1.5 rounded-full text-sm font-semibold mb-6 border border-blue-700">
+                        2026 여름방학 예비고1 통합과학
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight mb-4">
+                        진짜 전문가의<br>
+                        <span class="text-accent">통합과학</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl text-blue-100 font-light mb-8">
+                        시대인재 차병건T와 함께면 통합과학, 시작이 다릅니다.<br>
+                        정확한 분석, 흔들리지 않는 기준.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#curriculum" class="bg-accent text-blue-900 px-8 py-3.5 rounded-lg font-bold text-lg hover:bg-yellow-300 transition-colors text-center shadow-lg transform hover:-translate-y-1">
+                            시간표 확인하기
+                        </a>
+                        <a href="#contact" class="bg-white/10 backdrop-blur-sm border border-white/30 text-white px-8 py-3.5 rounded-lg font-bold text-lg hover:bg-white/20 transition-colors text-center">
+                            상담 신청
+                        </a>
+                    </div>
+                </div>
+                <!-- Abstract Hero Image Placeholder -->
+                <div class="hidden md:flex justify-center fade-in" style="animation-delay: 0.2s;">
+                    <div class="relative w-80 h-80 bg-gradient-to-tr from-blue-500 to-blue-300 rounded-full flex items-center justify-center shadow-2xl overflow-hidden border-4 border-white/20">
+                        <i class="fas fa-atom text-9xl text-white opacity-80"></i>
+                        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1563986768494-4dee2763ff0f?auto=format&fit=crop&q=80')] bg-cover bg-center opacity-30 mix-blend-multiply"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-5 text-center">
+                    <div class="inline-block relative">
+                        <div class="w-64 h-64 mx-auto rounded-2xl bg-gray-200 overflow-hidden shadow-xl relative z-10 border-4 border-white">
+                            <!-- User Provided Instructor Image -->
+                            <img src="data:image/jpeg;base64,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" alt="차병건 강사" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500">
+                        </div>
+                        <div class="absolute -bottom-4 -right-4 w-64 h-64 bg-accent/20 rounded-2xl z-0"></div>
+                    </div>
+                </div>
+                <div class="md:col-span-7">
+                    <h2 class="text-3xl font-extrabold text-gray-900 mb-2">차병건 T <span class="text-lg text-secondary font-medium ml-2">과학탐구 전문</span></h2>
+                    <div class="w-16 h-1 bg-secondary mb-8"></div>
+                    
+                    <ul class="space-y-4 text-lg text-gray-700">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-secondary mt-1.5 mr-3"></i>
+                            <span><span class="font-bold text-gray-900">현)</span> 시대인재 목동 통합과학 / 화학</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-secondary mt-1.5 mr-3"></i>
+                            <span><span class="font-bold text-gray-900">현)</span> 메가스터디 러셀 수능</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-secondary mt-1.5 mr-3"></i>
+                            <span><span class="font-bold text-gray-900">현)</span> 미래탐구 통합과학 / 화학</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-secondary mt-1.5 mr-3"></i>
+                            <span><span class="font-bold text-gray-900">현)</span> ㈜솔베이 에듀케이션 대표</span>
+                        </li>
+                        <li class="flex items-start text-gray-500">
+                            <i class="fas fa-history mt-1.5 mr-3"></i>
+                            <span>전) 다원교육 대치 외대부고 화학 / 압구정 지니어스올이즈에듀 부원장 / 메가스터디 전국모의고사 화학 검토위원</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Part 1: Analysis -->
+    <section id="analysis" class="py-20 bg-slate-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-secondary font-bold tracking-wider uppercase text-sm">Part 1</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mt-2">고등 통합과학 내신 완벽 분석</h2>
+                <p class="mt-4 text-xl text-gray-600">한가람고 2026 1학기 중간고사 분석 및 솔루션</p>
+            </div>
+
+            <!-- Hangaram Grade Distribution -->
+            <div class="mb-16 bg-white rounded-2xl shadow-lg p-8 border border-gray-100">
+                <h3 class="text-2xl font-bold text-gray-900 mb-6 border-b pb-4">통합과학 분석 (성취도 분포)</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-center border-collapse">
+                        <thead>
+                            <tr class="bg-blue-50 text-blue-900">
+                                <th class="py-3 px-4 font-bold border-b-2 border-blue-200">등급</th>
+                                <th class="py-3 px-4 font-bold border-b-2 border-blue-200">2025 1학기 (163명)</th>
+                                <th class="py-3 px-4 font-bold border-b-2 border-blue-200">2024 1학기 (186명)</th>
+                                <th class="py-3 px-4 font-bold border-b-2 border-blue-200">2022 1학기 (184명)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-gray-700">
+                            <tr class="border-b border-gray-100 hover:bg-slate-50">
+                                <td class="py-3 px-4 font-semibold text-primary">A</td>
+                                <td class="py-3 px-4">21.9%</td>
+                                <td class="py-3 px-4">18.5%</td>
+                                <td class="py-3 px-4">25.1%</td>
+                            </tr>
+                            <tr class="border-b border-gray-100 hover:bg-slate-50">
+                                <td class="py-3 px-4 font-semibold text-primary">B</td>
+                                <td class="py-3 px-4">17.5%</td>
+                                <td class="py-3 px-4">27.7%</td>
+                                <td class="py-3 px-4">16%</td>
+                            </tr>
+                            <tr class="border-b border-gray-100 hover:bg-slate-50">
+                                <td class="py-3 px-4 font-semibold text-primary">C</td>
+                                <td class="py-3 px-4">23.1%</td>
+                                <td class="py-3 px-4">15.2%</td>
+                                <td class="py-3 px-4">13.9%</td>
+                            </tr>
+                            <tr class="bg-gray-50 font-medium">
+                                <td class="py-3 px-4 text-gray-900">평균</td>
+                                <td class="py-3 px-4">74.7</td>
+                                <td class="py-3 px-4">72.5</td>
+                                <td class="py-3 px-4">73</td>
+                            </tr>
+                            <tr class="bg-gray-50 text-sm text-gray-500">
+                                <td class="py-2 px-4">표준편차</td>
+                                <td class="py-2 px-4">18.5</td>
+                                <td class="py-2 px-4">17</td>
+                                <td class="py-2 px-4">-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="mt-8 grid grid-cols-3 gap-4 text-center">
+                    <div class="bg-red-50 p-4 rounded-xl border border-red-100">
+                        <p class="text-sm text-red-600 font-bold mb-1">2025 개정 기준 1등급 (10%)</p>
+                        <p class="text-2xl font-black text-red-700">16명</p>
+                    </div>
+                    <div class="bg-orange-50 p-4 rounded-xl border border-orange-100">
+                        <p class="text-sm text-orange-600 font-bold mb-1">2025 개정 기준 2등급 (24%)</p>
+                        <p class="text-2xl font-black text-orange-700">39명</p>
+                    </div>
+                    <div class="bg-yellow-50 p-4 rounded-xl border border-yellow-100">
+                        <p class="text-sm text-yellow-600 font-bold mb-1">2025 개정 기준 3등급 (32%)</p>
+                        <p class="text-2xl font-black text-yellow-700">52명</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hangaram Analysis Card -->
+            <div class="grid lg:grid-cols-2 gap-10">
+                <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between mb-4 gap-2">
+                            <h3 class="text-2xl font-bold text-gray-900">한가람고 1학년 중간고사 정밀 분석</h3>
+                            <span class="bg-red-100 text-red-600 py-1 px-3 rounded-full text-sm font-bold">난이도: 상 (High)</span>
+                        </div>
+                        <p class="italic text-gray-600 mb-6 bg-slate-50 p-4 rounded-lg border-l-4 border-primary text-sm">
+                            "2022 개정 교육과정의 본질을 가장 완벽하게 꿰뚫은 시험. 단순 암기를 넘어선 '단위의 역사'와 '신소재 물리'의 깊이가 등급을 갈랐습니다."
+                        </p>
+                        <p class="text-gray-700 text-sm leading-relaxed mb-6">
+                            이번에 치러진 한가람고등학교 2026학년도 1학기 중간고사는 <strong>'2022 개정 교육과정의 방향성을 가장 잘 보여준 교과서적인 명품 시험'</strong>이라고 평가할 수 있습니다. 1페이지부터 등장한 '측정과 정보' 단원은 과거처럼 가볍게 넘어갈 수 있는 수준이 아니었으며, 후반부의 '신소재(반도체)' 파트까지 물리적 베이스를 강하게 요구했습니다.
+                        </p>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1">
+                                <span class="text-blue-800">우주와 지구의 기원 (지구과학)</span>
+                                <span>30%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-1.5"><div class="bg-blue-600 h-1.5 rounded-full" style="width: 30%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1">
+                                <span class="text-green-700">원소의 주기성과 화학결합 (화학)</span>
+                                <span>30%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-1.5"><div class="bg-green-500 h-1.5 rounded-full" style="width: 30%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1">
+                                <span class="text-purple-700">과학의 기초: 측정과 단위 (물리)</span>
+                                <span>20%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-1.5"><div class="bg-purple-500 h-1.5 rounded-full" style="width: 20%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1">
+                                <span class="text-orange-700">물질의 전기적 성질 및 신소재 (물리)</span>
+                                <span>20%</span>
+                            </div>
+                            <div class="w-full bg-gray-200 rounded-full h-1.5"><div class="bg-orange-500 h-1.5 rounded-full" style="width: 20%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hangaram Key Questions -->
+                <div class="space-y-4">
+                    <div class="bg-white rounded-xl shadow-md p-5 border-l-4 border-purple-500">
+                        <h4 class="font-bold text-base text-gray-900 mb-2 flex items-center">
+                            <span class="bg-purple-100 text-purple-800 text-xs px-2 py-0.5 rounded mr-2">22개정 핵심</span> 객관식 1번, 4번 (SI 단위계와 측정)
+                        </h4>
+                        <p class="text-xs text-gray-600">
+                            단순 접두어 암기를 넘어(atto, nano 등), '킬로그램 원기'의 폐기와 '플랑크 상수'를 이용한 새로운 질량 정의의 <strong>역사적 흐름과 이유</strong>를 묻는 최고급 문항.
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-md p-5 border-l-4 border-red-500">
+                        <h4 class="font-bold text-base text-gray-900 mb-2 flex items-center">
+                            <span class="bg-red-100 text-red-800 text-xs px-2 py-0.5 rounded mr-2">최고 난도 킬러</span> 객관식 25, 26번 (반도체/다이오드)
+                        </h4>
+                        <p class="text-xs text-gray-600">
+                            물리1 수준에 근접. 비저항 그래프 해석 및 p-n 접합 다이오드의 순방향/역방향 바이어스를 회로도 내에서 스스로 판단해야 하며, 불순물 반도체의 전하 나르개 이동 방향까지 묻는 고난도 통합 문항.
+                        </p>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-md p-5 border-l-4 border-blue-500">
+                        <h4 class="font-bold text-base text-gray-900 mb-2 flex items-center">
+                            <span class="bg-blue-100 text-blue-800 text-xs px-2 py-0.5 rounded mr-2">퀄리티 우수</span> 객관식 7, 8번 (스펙트럼 분석)
+                        </h4>
+                        <p class="text-xs text-gray-600">
+                            스펙트럼의 흡수선/방출선을 구분하고 별의 대기 성분을 유추하는 정석적이고 깔끔한 문항. 수능형 자료제시 문항의 표본.
+                        </p>
+                    </div>
+
+                    <div class="bg-gradient-to-r from-primary to-secondary rounded-xl shadow-md p-5 text-white">
+                        <h4 class="font-bold text-base mb-3 text-blue-100"><i class="fas fa-flag-checkered mr-2"></i>기말고사 1등급을 위한 솔루션</h4>
+                        <ul class="text-xs space-y-2">
+                            <li><strong>1. 역학적 시스템 완벽한 물리적 직관 구축:</strong> 공식 대입이 아닌 $v-t$ 그래프 분석 및 복합 상황(충돌 등) 체화 필수.</li>
+                            <li><strong>2. 지구 및 생명 시스템 디테일 암기/실험 해석:</strong> 교과서/프린트에 나온 모든 실험 조건(농도 변화 등) 완벽 숙지.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center bg-gray-900 text-white p-6 rounded-2xl shadow-xl">
+                 <p class="text-lg md:text-xl font-bold">"과학은 제대로 된 방향으로 공부할 때 가장 정직하게 오르는 과목입니다."</p>
+                 <p class="text-sm text-gray-400 mt-2">[1등 과학, 결과가 다른 선택] 차병건 1등 과학 연구소</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Part 2: System & Contents -->
+    <section id="system" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-secondary font-bold tracking-wider uppercase text-sm">Part 2</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mt-2">예비고1 통합과학 정복 빌드업</h2>
+                <p class="mt-4 text-xl text-gray-600">포기 없는 관리와 탄탄한 콘텐츠로 실력을 완성합니다.</p>
+            </div>
+
+            <!-- Management System -->
+            <div class="mb-20">
+                <h3 class="text-2xl font-bold text-center mb-10 gradient-text">1st SCIENCE 관리 시스템</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-slate-50 p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-slate-100 text-center">
+                        <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4 class="font-bold text-xl mb-3 text-gray-900">스마트 과제 점검</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            [차병건 1등 과학 연구소] 전용 앱을 통한 중간 점검.<br>매주 O/X 빈칸 채우기 등 Link TEST 진행으로 꾸준한 학습을 유도합니다.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-slate-100 text-center">
+                        <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <h4 class="font-bold text-xl mb-3 text-gray-900">약점을 강점으로, 클리닉</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            과제물 미흡, 데일리테스트 기준 이하 시 <strong>필수 클리닉</strong>.<br>앱을 통해 누구나 쉽게 <strong>신청 클리닉</strong>을 예약할 수 있습니다.
+                        </p>
+                    </div>
+                    <div class="bg-slate-50 p-8 rounded-2xl shadow-sm hover:shadow-md transition-shadow border border-slate-100 text-center">
+                        <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h4 class="font-bold text-xl mb-3 text-gray-900">밀착 소통 관리</h4>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            상세 성적표 문자 발송, 학부모님 비정기 상담 전화, 학생 단톡방 및 동영상 보강 확인 테스트까지 빈틈없이 관리합니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contents -->
+            <div class="bg-blue-900 rounded-3xl p-8 md:p-12 text-white shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 opacity-10 pointer-events-none">
+                    <i class="fas fa-book-open text-[20rem] -mt-10 -mr-10"></i>
+                </div>
+                <div class="relative z-10">
+                    <h3 class="text-2xl font-bold mb-8 flex items-center"><i class="fas fa-layer-group text-accent mr-3"></i> 1st SCIENCE 독보적 수업 컨텐츠</h3>
+                    <div class="grid md:grid-cols-2 gap-x-12 gap-y-8">
+                        <div>
+                            <h4 class="text-xl font-semibold mb-3 text-blue-200 border-b border-blue-700 pb-2">개정 교육과정 완벽 대비</h4>
+                            <ul class="space-y-2 text-sm text-blue-50">
+                                <li><i class="fas fa-check text-accent mr-2"></i> 목동, 대치, 강남, 서초 등 전국 기출 문항 분석</li>
+                                <li><i class="fas fa-check text-accent mr-2"></i> 고2/고3 통합과학 연계 모의고사 변형 문항</li>
+                                <li><i class="fas fa-check text-accent mr-2"></i> EBS 연계 교재 통합과학 문항 반영</li>
+                                <li><i class="fas fa-check text-accent mr-2"></i> 1st SCIENCE 솔베이 내신 모의고사 (10회차)</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-semibold mb-3 text-blue-200 border-b border-blue-700 pb-2">업그레이드 주간 과제물</h4>
+                            <ul class="space-y-2 text-sm text-blue-50 mb-4">
+                                <li><strong class="text-white">주간지1 [썸머 통합과학 Day by Day]:</strong> O/X 빈칸완성(10) + 개념잡기(20) + 심화문항(10)</li>
+                                <li><strong class="text-white">주간지2 [썸머 통합과학 Self TEST]:</strong> 해설 없는 과제. 개념(5) + 심화(5)</li>
+                            </ul>
+                            <div class="bg-white/10 rounded-lg p-3 text-xs text-blue-100 flex items-center">
+                                <i class="fas fa-star text-accent mr-2 text-lg"></i>
+                                개별 맞춤 오답노트 [블랙박스], 수업/학교 손필기 노트 제공! 매 시간 데일리 테스트 상위 10% 기프티콘 증정.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Part 3: Results & Curriculum -->
+    <section id="results" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-secondary font-bold tracking-wider uppercase text-sm">Part 3</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mt-2">압도적 결과 그리고 목표</h2>
+            </div>
+
+            <!-- Hall of Fame -->
+            <div class="grid md:grid-cols-2 gap-8 mb-20">
+                <div class="bg-white rounded-2xl shadow-sm p-8 border border-gray-100">
+                    <h3 class="text-xl font-bold text-primary mb-6 flex items-center">
+                        <i class="fas fa-trophy text-accent mr-3 text-2xl"></i> 고등 내신 최상위권 배출
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="border-l-4 border-blue-500 pl-4 py-1">
+                            <p class="font-bold text-gray-900">외대부고, 현대고, 세화고, 반포고 등</p>
+                            <p class="text-sm text-gray-600 mt-1">화학 전교 1등 다수, 수강생 대다수 1~2등급 달성</p>
+                        </div>
+                        <div class="border-l-4 border-blue-500 pl-4 py-1">
+                            <p class="font-bold text-gray-900">메가스터디 러셀 </p>
+                            <p class="text-sm text-gray-600 mt-1">수강생 87명 중 화학 전교1등 8명, 1등급 42명 배출</p>
+                        </div>
+                        <div class="border-l-4 border-blue-500 pl-4 py-1">
+                            <p class="font-bold text-gray-900">시대인재 한가람고/강서고/신목고</p>
+                            <p class="text-sm text-gray-600 mt-1">1, 2학기 연속 1~2등급 다수 배출 (고2 화학 70%가 2등급 이내)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-sm p-8 border border-gray-100">
+                    <h3 class="text-xl font-bold text-primary mb-6 flex items-center">
+                        <i class="fas fa-university text-accent mr-3 text-2xl"></i> 메이저 대입 합격 실적(2025-26학년도)
+                    </h3>
+                    <div class="grid grid-cols-2 gap-4 text-sm">
+                        <div class="bg-slate-50 p-3 rounded-lg text-center"><span class="font-bold text-gray-900 block">서울대</span> 치의예 1명</div>
+                        <div class="bg-slate-50 p-3 rounded-lg text-center"><span class="font-bold text-gray-900 block">연세대</span> 의예 1명 / 일반 6명</div>
+                        <div class="bg-slate-50 p-3 rounded-lg text-center"><span class="font-bold text-gray-900 block">가톨릭/중앙/경희대</span> 의예 각 1명</div>
+                        <div class="bg-slate-50 p-3 rounded-lg text-center"><span class="font-bold text-gray-900 block">중앙/이화/충남/계명</span> 약대 다수</div>
+                        <div class="bg-slate-50 p-3 rounded-lg text-center"><span class="font-bold text-gray-900 block">고려대</span> 8명</div>
+                        <div class="bg-slate-50 p-3 rounded-lg text-center"><span class="font-bold text-gray-900 block">성균관대</span> 9명 등</div>
+                    </div>
+                    <p class="text-xs text-gray-400 mt-4 text-right">*수강생 기준, 정시 인원파악 중</p>
+                </div>
+            </div>
+
+            <!-- Curriculum Table -->
+            <div id="curriculum" class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100 mb-10">
+                <div class="bg-primary px-8 py-6 text-white text-center">
+                    <h3 class="text-2xl font-bold">예비고1 통합과학 물·화 기본완성 (8+1회)</h3>
+                    <p class="mt-2 text-blue-200">7/24 금요일 개강 | 수요일, 금요일 오전 10:00 ~ 1:00 (주 2회)</p>
+                </div>
+                <div class="p-8">
+                    <div class="flex flex-wrap gap-2 justify-center mb-8">
+                        <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm font-medium">#기본개념_완벽정리</span>
+                        <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm font-medium">#개념80%+문풀20%</span>
+                        <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm font-medium">#겨울방학_심화수업_필수과정</span>
+                        <span class="bg-gray-100 text-gray-700 px-3 py-1 rounded-full text-sm font-medium">#밀착관리</span>
+                    </div>
+                    
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-slate-50 text-gray-700">
+                                    <th class="py-4 px-6 font-bold border-b-2 border-gray-200 w-24">회차</th>
+                                    <th class="py-4 px-6 font-bold border-b-2 border-gray-200">학습 내용</th>
+                                </tr>
+                            </thead>
+                            <tbody class="text-gray-600">
+                                <tr class="border-b border-gray-100 hover:bg-slate-50 transition-colors">
+                                    <td class="py-3 px-6 font-semibold text-primary">1회차</td>
+                                    <td class="py-3 px-6">우주초기 원소</td>
+                                </tr>
+                                <tr class="border-b border-gray-100 hover:bg-slate-50 transition-colors">
+                                    <td class="py-3 px-6 font-semibold text-primary">2회차</td>
+                                    <td class="py-3 px-6">주기율표와 화학 결합(1)</td>
+                                </tr>
+                                <tr class="border-b border-gray-100 hover:bg-slate-50 transition-colors">
+                                    <td class="py-3 px-6 font-semibold text-primary">3회차</td>
+                                    <td class="py-3 px-6">주기율표와 화학 결합(2) / 역학의 기초</td>
+                                </tr>
+                                <tr class="border-b border-gray-100 hover:bg-slate-50 transition-colors">
+                                    <td class="py-3 px-6 font-semibold text-primary">4회차</td>
+                                    <td class="py-3 px-6">역학적 시스템과 중력 / 충돌과 안전(1)</td>
+                                </tr>
+                                <tr class="border-b border-gray-100 hover:bg-slate-50 transition-colors">
+                                    <td class="py-3 px-6 font-semibold text-primary">5회차</td>
+                                    <td class="py-3 px-6">충돌과 안전(2) / 산화환원(1)</td>
+                                </tr>
+                                <tr class="border-b border-gray-100 hover:bg-slate-50 transition-colors">
+                                    <td class="py-3 px-6 font-semibold text-primary">6회차</td>
+                                    <td class="py-3 px-6">산화환원(2) / 중화반응(1)</td>
+                                </tr>
+                                <tr class="border-b border-gray-100 hover:bg-slate-50 transition-colors">
+                                    <td class="py-3 px-6 font-semibold text-primary">7회차</td>
+                                    <td class="py-3 px-6">중화반응(2) / 반응열</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timetable -->
+            <div class="bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100">
+                <div class="bg-gray-800 px-8 py-6 text-white text-center">
+                    <h3 class="text-2xl font-bold">2026년 차병건T 시대인재 시간표</h3>
+                </div>
+                <div class="p-8 overflow-x-auto">
+                    <table class="w-full text-center border-collapse border border-gray-200">
+                        <thead>
+                            <tr class="bg-slate-100 text-gray-800">
+                                <th class="py-3 px-4 border border-gray-200 font-bold w-1/4">수요일</th>
+                                <th class="py-3 px-4 border border-gray-200 font-bold w-1/4">금요일</th>
+                                <th class="py-3 px-4 border border-gray-200 font-bold w-1/4">일요일</th>
+                                <th class="py-3 px-4 border border-gray-200 font-bold w-1/4 bg-blue-50 text-primary">목동 시대인재 클리닉</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-sm">
+                            <tr>
+                                <td class="py-4 px-4 border border-gray-200 align-top">
+                                    <div class="font-bold text-blue-800 mb-1">예비고1 통합과학 물·화 기본완성</div>
+                                    <div class="text-gray-600">10:00 - 1:00</div>
+                                </td>
+                                <td class="py-4 px-4 border border-gray-200 align-top">
+                                    <div class="font-bold text-blue-800 mb-1">예비고1 통합과학 물·화 기본완성</div>
+                                    <div class="text-gray-600">10:00 - 1:00</div>
+                                </td>
+                                <td class="py-4 px-4 border border-gray-200 align-top">
+                                    <div class="font-bold text-purple-800 mb-1">고1 통합과학 킬러집중</div>
+                                    <div class="text-gray-600">10:00 - 1:00</div>
+                                </td>
+                                <td rowspan="2" class="py-4 px-4 border border-gray-200 align-top text-left bg-blue-50/50">
+                                    <ul class="space-y-2 text-gray-700">
+                                        <li>• <span class="font-semibold">(수,금)</span> 오후 1:00 - 3:00 현장</li>
+                                        <li>• <span class="font-semibold">(일)</span> 오전 9:00 - 오후 10:00 현장</li>
+                                        <li>• [1등 과학 연구소 앱] 개별 신청</li>
+                                        <li class="text-red-600 font-medium mt-3 border-t border-blue-200 pt-2">• 필수 클리닉 대상:
+                                            <ul class="list-disc ml-5 mt-1 text-sm text-gray-600">
+                                                <li>데일리 테스트 기준 미달</li>
+                                                <li>과제물 미수행</li>
+                                                <li>동영상 시청 테스트 미통과</li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 px-4 border border-gray-200 align-top">
+                                    <div class="font-bold text-green-800 mb-1">고2 화학 물질과 에너지</div>
+                                    <div class="text-gray-600">2:00 - 5:00</div>
+                                </td>
+                                <td class="py-4 px-4 border border-gray-200 align-top">
+                                    <div class="font-bold text-green-800 mb-1">고2 화학 화학 반응의 세계</div>
+                                    <div class="text-gray-600">2:00 - 5:00</div>
+                                </td>
+                                <td class="py-4 px-4 border border-gray-200"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote & Footer -->
+    <footer id="contact" class="bg-gray-900 text-white pt-20 pb-10">
+        <div class="max-w-4xl mx-auto px-4 text-center mb-16">
+            <i class="fas fa-quote-left text-4xl text-gray-700 mb-6"></i>
+            <h2 class="text-3xl md:text-4xl font-black mb-4">노력에는 재능이 필요 없다.</h2>
+            <p class="text-xl font-light text-gray-400 italic mb-6">
+                "There may be people that have more talent than you, but there's no excuse for anyone to work harder than you do."
+            </p>
+            <p class="text-accent font-semibold">- Derek Jeter -</p>
+        </div>
+
+        <div class="border-t border-gray-800 pt-10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center">
+                    <i class="fas fa-flask text-3xl text-secondary mr-3"></i>
+                    <div>
+                        <h3 class="text-xl font-bold tracking-tight">차병건 1등 과학 연구소</h3>
+                        <p class="text-gray-500 text-sm mt-1">예비고1 통합과학 / 2026 시대인재</p>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-4 bg-gray-800 px-6 py-3 rounded-full">
+                    <i class="fas fa-phone-alt text-secondary"></i>
+                    <span class="text-xl font-bold tracking-wider">010 - 4491 - 5246</span>
+                </div>
+            </div>
+            <div class="text-center text-gray-600 text-sm mt-10">
+                &copy; 2026 차병건 1등 과학 연구소. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
